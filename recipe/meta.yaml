@@ -3,7 +3,7 @@
 
 package:
   name: r-gap
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 2828d320ee2b056f4b10550e04166d3e7b8ca67d934de60ce7ceba2532b9afab
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
